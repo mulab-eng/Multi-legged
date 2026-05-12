@@ -337,7 +337,7 @@ class RotateAroundDemo(ShowBase):
 
         self.camera.lookAt(0, 0, 1)
 
-        print(dt, self._sim_time)
+        # print(dt, self._sim_time)
 
         z_prev1 = self.Z1
         z_prev2 = self.Z2
